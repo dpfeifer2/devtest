@@ -1,4 +1,3 @@
 {
-  "platform": "windows",
-  "virtualization": "nested"
+  "platform": "windows"
 }
